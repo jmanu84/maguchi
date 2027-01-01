@@ -69,8 +69,8 @@ products.forEach((product, index) => {
   link.className = 'product-button';
   link.target = '_blank';
   link.rel = 'noopener';
-  link.href = whatsappUrl(`Hola, me gustaría recibir información sobre el ${product.name}.`);
-  link.textContent = 'Consultar este jabón ↗';
+  link.href = whatsappUrl(`Hola, quiero comprar el ${product.name}.`);
+  link.textContent = 'Lo quiero ↗';
 
   info.append(number, heading, tag, description, link);
   article.append(photo, info);
