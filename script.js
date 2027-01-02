@@ -24,6 +24,13 @@ const products = [
     description: 'Una variedad inspirada en el coco para acompañar tu ritual diario con una experiencia agradable y delicada.',
     image: 'assets/img/coco.png',
     alt: 'Jabón artesanal de aceite de coco'
+  },
+  {
+    name: 'Jabón de Arroz',
+    tagline: 'Suavidad y luminosidad',
+    description: 'Inspirado en las propiedades tradicionales del arroz, ideal para brindar una limpieza delicada que acompaña el cuidado diario de tu piel.',
+    image: 'assets/img/arroz.png',
+    alt: 'Jabón artesanal de arroz'
   }
 ];
 
