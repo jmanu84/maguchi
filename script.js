@@ -8,21 +8,21 @@ const products = [
     name: 'Jabón de Avena y Miel',
     tagline: 'Humecta y suaviza',
     description: 'Una combinación inspirada en la avena y la miel para convertir la limpieza cotidiana en un momento de suavidad y cuidado.',
-    image: '',
+    image: 'assets/img/avena.png',
     alt: 'Jabón artesanal de avena y miel'
   },
   {
     name: 'Jabón de Sábila',
     tagline: 'Frescura y cuidado',
     description: 'Inspirado en la sábila, este jabón es una invitación a disfrutar de una rutina de cuidado sencilla y natural.',
-    image: '',
+    image: 'assets/img/sabila.png',
     alt: 'Jabón artesanal de sábila'
   },
   {
     name: 'Jabón de Aceite de Coco',
     tagline: 'Un toque de suavidad',
     description: 'Una variedad inspirada en el coco para acompañar tu ritual diario con una experiencia agradable y delicada.',
-    image: '',
+    image: 'assets/img/coco.png',
     alt: 'Jabón artesanal de aceite de coco'
   }
 ];
